@@ -1,0 +1,36 @@
+@my1_microsoft_HostAddress = http://localhost:5045/api
+
+GET {{my1_microsoft_HostAddress}}/weatherforecast/
+Accept: application/json
+
+### get all
+GET {{my1_microsoft_HostAddress}}/pizza/
+Accept: application/json
+
+### create
+POST {{my1_microsoft_HostAddress}}/pizza/
+Content-Type: application/json
+
+{
+    "name": "Hawaii",
+    "isGlutenFree": false
+}
+
+### get by id
+GET {{my1_microsoft_HostAddress}}/pizza/1
+Accept: application/json
+
+### delete
+DELETE {{my1_microsoft_HostAddress}}/pizza/1
+
+### update
+PUT {{my1_microsoft_HostAddress}}/pizza/3
+Content-Type: application/json
+
+{
+    "id": 3,
+    "name": "Hawaiian",
+    "isGlutenFree": false
+}
+
+###
